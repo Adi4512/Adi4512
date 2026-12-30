@@ -2,7 +2,7 @@
 
 # Hello World!, I'm Adi, a Web Developer 👋🏼:
 
-🛜 Currently working @ [TCS](https://www.tcs.com/)<br>👨🏼‍💻 Working as a web developer since 2023 <br>🚀 Software Engineer by Day, Entrepreneur by Night <br>✨ Check me out [Portfolio](https://adityasharma-portfolio-o3mf.vercel.app/)<br>📨 Just shoot me a dm [here](https://x.com/adisha_10)</br>
+🛜 Currently working @ [Motorola Solutions](https://www.motorolasolutions.com/)<br>👨🏼‍💻 Working as a developer since 2023 <br>🚀 Software Engineer by Day, Entrepreneur by Night <br>✨ Check me out [Portfolio](https://adityasharma-portfolio-chi.vercel.app/)<br>📨 Just shoot me a dm [here](https://x.com/adisha_10)</br>
 
 # 💻 Tech Stack:
 
@@ -11,7 +11,7 @@
 
 # 📈 GitHub Stats:
 
-![Adi's GitHub stats](https://github-readme-stats.vercel.app/api?username=Adi4512&show_icons=true&theme=dark&rank_icon=github&hide=contribs&include_all_commits=true)
+![Adi's GitHub stats]()
 
 # 👁️ Profile Hits:
 ![](https://komarev.com/ghpvc/?username=Adi4512)
